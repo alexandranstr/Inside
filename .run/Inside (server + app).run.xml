@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Inside (server + app)" type="CompoundRunConfigurationType">
+    <toRun name="Inside Server" type="ShConfigurationType" />
+    <toRun name="Inside App" type="AndroidRunConfigurationType" />
+    <method v="2" />
+  </configuration>
+</component>

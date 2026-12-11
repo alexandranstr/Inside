@@ -16,3 +16,8 @@ Server: Ktor (Kotlin).
 ## Status
 
 Work in progress.
+
+## Running it
+
+Open the `Inside/` folder in Android Studio: both projects show up side by side. Pick the **Inside (server + app)** run configuration to start the Ktor server and the app together.
+Each project also builds on its own (`inside-app/gradlew`, `inside-server/gradlew`).
