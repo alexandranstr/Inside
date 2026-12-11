@@ -19,3 +19,5 @@ output-metadata.json
 *.hprof
 *.log
 .DS_Store
+
+.env

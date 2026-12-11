@@ -1,0 +1,1688 @@
+[
+  {
+    "id": 1,
+    "name": "Water",
+    "aliases": [
+      "aqua",
+      "eau"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "The base of most products; dissolves the other ingredients."
+  },
+  {
+    "id": 2,
+    "name": "Glycerin",
+    "aliases": [
+      "glycerine",
+      "glycerol"
+    ],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Humectant that draws water into the skin and keeps it hydrated."
+  },
+  {
+    "id": 3,
+    "name": "Hyaluronic Acid",
+    "aliases": [],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Holds water in the upper layers of the skin; suits every skin type."
+  },
+  {
+    "id": 4,
+    "name": "Sodium Hyaluronate",
+    "aliases": [
+      "hyaluronate"
+    ],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Salt form of hyaluronic acid; penetrates the skin more easily."
+  },
+  {
+    "id": 5,
+    "name": "Panthenol",
+    "aliases": [
+      "d-panthenol",
+      "provitamin b5",
+      "dexpanthenol"
+    ],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Provitamin B5; hydrates and soothes irritated skin."
+  },
+  {
+    "id": 6,
+    "name": "Urea",
+    "aliases": [],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Deeply hydrates and softens rough skin; useful for dry skin."
+  },
+  {
+    "id": 7,
+    "name": "Butylene Glycol",
+    "aliases": [],
+    "category": "HUMECTANT",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Light humectant that helps the other ingredients absorb."
+  },
+  {
+    "id": 8,
+    "name": "Propylene Glycol",
+    "aliases": [],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Common humectant; can irritate very sensitive skin."
+  },
+  {
+    "id": 9,
+    "name": "Niacinamide",
+    "aliases": [
+      "nicotinamide",
+      "vitamin b3"
+    ],
+    "category": "NIACINAMIDE",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Vitamin B3; reduces visible pores, redness and excess sebum."
+  },
+  {
+    "id": 10,
+    "name": "Retinol",
+    "aliases": [
+      "vitamin a"
+    ],
+    "category": "RETINOID",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": true,
+    "description": "Retinoid that speeds up cell renewal. Use in the evening, with SPF the next day."
+  },
+  {
+    "id": 11,
+    "name": "Retinyl Palmitate",
+    "aliases": [
+      "vitamin a palmitate"
+    ],
+    "category": "RETINOID",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": true,
+    "description": "Gentle form of vitamin A, less effective than retinol."
+  },
+  {
+    "id": 12,
+    "name": "Hydroxypinacolone Retinoate",
+    "aliases": [
+      "granactive retinoid",
+      "hpr"
+    ],
+    "category": "RETINOID",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": true,
+    "description": "Newer retinoid, better tolerated than classic retinol."
+  },
+  {
+    "id": 13,
+    "name": "Adapalene",
+    "aliases": [],
+    "category": "ADAPALENE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": true,
+    "description": "Third-generation retinoid for acne. Unlike other retinoids it stays stable next to benzoyl peroxide, so the two are often prescribed together."
+  },
+  {
+    "id": 14,
+    "name": "Glycolic Acid",
+    "aliases": [],
+    "category": "AHA",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": true,
+    "description": "Small-molecule AHA; exfoliates strongly and increases sun sensitivity."
+  },
+  {
+    "id": 15,
+    "name": "Lactic Acid",
+    "aliases": [],
+    "category": "AHA",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": true,
+    "description": "Gentle AHA that exfoliates and hydrates at the same time."
+  },
+  {
+    "id": 16,
+    "name": "Mandelic Acid",
+    "aliases": [],
+    "category": "AHA",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": true,
+    "description": "Large-molecule AHA, the gentlest of the exfoliating acids."
+  },
+  {
+    "id": 17,
+    "name": "Salicylic Acid",
+    "aliases": [
+      "beta hydroxy acid",
+      "bha"
+    ],
+    "category": "BHA",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "BHA that gets into pores and clears sebum; suits oily skin."
+  },
+  {
+    "id": 18,
+    "name": "Salix Alba Bark Extract",
+    "aliases": [
+      "willow bark extract"
+    ],
+    "category": "BHA",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Willow bark extract, a natural and gentle source of salicylic acid."
+  },
+  {
+    "id": 19,
+    "name": "Ascorbic Acid",
+    "aliases": [
+      "l-ascorbic acid",
+      "vitamin c"
+    ],
+    "category": "VITAMIN_C",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Pure vitamin C, an antioxidant that evens out skin tone. Best in the morning."
+  },
+  {
+    "id": 20,
+    "name": "Sodium Ascorbyl Phosphate",
+    "aliases": [
+      "sap"
+    ],
+    "category": "VITAMIN_C",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Stable, gentle vitamin C derivative."
+  },
+  {
+    "id": 21,
+    "name": "Ascorbyl Glucoside",
+    "aliases": [],
+    "category": "VITAMIN_C",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Vitamin C derivative that slowly converts into the active form."
+  },
+  {
+    "id": 22,
+    "name": "Benzoyl Peroxide",
+    "aliases": [],
+    "category": "BENZOYL_PEROXIDE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE",
+      "DRY"
+    ],
+    "eveningOnly": false,
+    "description": "Kills acne-causing bacteria, but dries and irritates the skin."
+  },
+  {
+    "id": 23,
+    "name": "Azelaic Acid",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Reduces redness and dark spots; well tolerated even by sensitive skin."
+  },
+  {
+    "id": 24,
+    "name": "Parfum",
+    "aliases": [
+      "fragrance",
+      "perfume",
+      "aroma"
+    ],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Fragrance blend, one of the most common causes of irritation and allergy."
+  },
+  {
+    "id": 25,
+    "name": "Linalool",
+    "aliases": [],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Fragrant compound from lavender and citrus; can cause allergies."
+  },
+  {
+    "id": 26,
+    "name": "Limonene",
+    "aliases": [
+      "d-limonene"
+    ],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Fragrant compound from citrus peel; can irritate sensitive skin."
+  },
+  {
+    "id": 27,
+    "name": "Alcohol Denat.",
+    "aliases": [
+      "denatured alcohol",
+      "sd alcohol",
+      "alcohol",
+      "ethanol"
+    ],
+    "category": "ALCOHOL",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "DRY",
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Alcohol that dries the skin and weakens its protective barrier."
+  },
+  {
+    "id": 28,
+    "name": "Cetearyl Alcohol",
+    "aliases": [
+      "cetostearyl alcohol"
+    ],
+    "category": "OTHER",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Fatty alcohol that softens the skin. Unlike denatured alcohol, it does not dry it out."
+  },
+  {
+    "id": 29,
+    "name": "Cetyl Alcohol",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Emollient fatty alcohol that gives creams their texture."
+  },
+  {
+    "id": 30,
+    "name": "Cocos Nucifera Oil",
+    "aliases": [
+      "coconut oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 4,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Nourishing oil, but it can clog pores on oily or acne-prone skin."
+  },
+  {
+    "id": 31,
+    "name": "Isopropyl Myristate",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 5,
+    "irritant": false,
+    "avoidFor": [
+      "OILY"
+    ],
+    "eveningOnly": false,
+    "description": "Emollient that gives a smooth texture, but clogs pores very easily."
+  },
+  {
+    "id": 32,
+    "name": "Butyrospermum Parkii Butter",
+    "aliases": [
+      "shea butter"
+    ],
+    "category": "OIL",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Shea butter; nourishes and protects dry skin."
+  },
+  {
+    "id": 33,
+    "name": "Simmondsia Chinensis Seed Oil",
+    "aliases": [
+      "jojoba oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Jojoba oil, similar to the skin's natural sebum."
+  },
+  {
+    "id": 34,
+    "name": "Argania Spinosa Kernel Oil",
+    "aliases": [
+      "argan oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Argan oil, rich in vitamin E; nourishes without feeling heavy."
+  },
+  {
+    "id": 35,
+    "name": "Squalane",
+    "aliases": [],
+    "category": "OIL",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Light, stable oil; hydrates without a greasy feel."
+  },
+  {
+    "id": 36,
+    "name": "Paraffinum Liquidum",
+    "aliases": [
+      "mineral oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Mineral oil that forms a protective layer and stops water loss."
+  },
+  {
+    "id": 37,
+    "name": "Ceramide NP",
+    "aliases": [
+      "ceramide 3",
+      "ceramide"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Natural skin lipid; repairs the protective barrier."
+  },
+  {
+    "id": 38,
+    "name": "Allantoin",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Soothes the skin and helps it recover."
+  },
+  {
+    "id": 39,
+    "name": "Centella Asiatica Extract",
+    "aliases": [
+      "cica",
+      "gotu kola"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Soothing extract; reduces redness and supports healing."
+  },
+  {
+    "id": 40,
+    "name": "Tocopherol",
+    "aliases": [
+      "vitamin e"
+    ],
+    "category": "OTHER",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Vitamin E, an antioxidant that protects both the skin and the product."
+  },
+  {
+    "id": 41,
+    "name": "Dimethicone",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Silicone that smooths the skin and forms a protective layer."
+  },
+  {
+    "id": 42,
+    "name": "Zinc Oxide",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Mineral SPF filter, gentle on sensitive skin."
+  },
+  {
+    "id": 43,
+    "name": "Titanium Dioxide",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Mineral SPF filter that reflects UV rays."
+  },
+  {
+    "id": 44,
+    "name": "Phenoxyethanol",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Preservative used in low concentrations; well tolerated."
+  },
+  {
+    "id": 45,
+    "name": "Methylisothiazolinone",
+    "aliases": [
+      "mit"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Preservative that often causes contact allergies."
+  },
+  {
+    "id": 46,
+    "name": "Sodium Lauryl Sulfate",
+    "aliases": [
+      "sls"
+    ],
+    "category": "OTHER",
+    "comedogenic": 5,
+    "irritant": true,
+    "avoidFor": [
+      "DRY",
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Strong cleansing agent that dries and irritates the skin."
+  },
+  {
+    "id": 47,
+    "name": "Lanolin",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Natural wax from sheep's wool; very nourishing for dry skin."
+  },
+  {
+    "id": 48,
+    "name": "Sodium PCA",
+    "aliases": [
+      "sodium pyrrolidone carboxylate"
+    ],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Part of the skin's natural moisturizing factor; draws in water."
+  },
+  {
+    "id": 49,
+    "name": "Betaine",
+    "aliases": [],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Gentle humectant derived from sugar beet; hydrates and soothes."
+  },
+  {
+    "id": 50,
+    "name": "Sorbitol",
+    "aliases": [],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Sugar alcohol humectant that helps the skin hold water."
+  },
+  {
+    "id": 51,
+    "name": "Propanediol",
+    "aliases": [
+      "1 3-propanediol"
+    ],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Plant-derived humectant and solvent, gentler alternative to propylene glycol."
+  },
+  {
+    "id": 52,
+    "name": "Pentylene Glycol",
+    "aliases": [],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Humectant that also boosts preservatives."
+  },
+  {
+    "id": 53,
+    "name": "Sodium Lactate",
+    "aliases": [],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Salt of lactic acid used for hydration and pH control; not an exfoliant."
+  },
+  {
+    "id": 54,
+    "name": "Aloe Barbadensis Leaf Juice",
+    "aliases": [
+      "aloe vera",
+      "aloe barbadensis leaf extract"
+    ],
+    "category": "HUMECTANT",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Hydrating and soothing plant juice."
+  },
+  {
+    "id": 55,
+    "name": "Retinal",
+    "aliases": [
+      "retinaldehyde"
+    ],
+    "category": "RETINOID",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": true,
+    "description": "Retinoid one step closer to retinoic acid than retinol; faster but stronger."
+  },
+  {
+    "id": 56,
+    "name": "Tretinoin",
+    "aliases": [
+      "retinoic acid"
+    ],
+    "category": "RETINOID",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": true,
+    "description": "Prescription retinoid for acne and photoaging; very effective and often irritating."
+  },
+  {
+    "id": 57,
+    "name": "Gluconolactone",
+    "aliases": [
+      "pha"
+    ],
+    "category": "AHA",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Polyhydroxy acid (PHA): a gentler exfoliant related to AHAs."
+  },
+  {
+    "id": 58,
+    "name": "Lactobionic Acid",
+    "aliases": [],
+    "category": "AHA",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Polyhydroxy acid (PHA) that exfoliates gently and hydrates."
+  },
+  {
+    "id": 59,
+    "name": "Betaine Salicylate",
+    "aliases": [],
+    "category": "BHA",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Milder form of salicylic acid that unclogs pores."
+  },
+  {
+    "id": 60,
+    "name": "Capryloyl Salicylic Acid",
+    "aliases": [
+      "lha",
+      "lipohydroxy acid"
+    ],
+    "category": "BHA",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Lipohydroxy acid (LHA), a salicylic acid derivative that exfoliates slowly."
+  },
+  {
+    "id": 61,
+    "name": "3-O-Ethyl Ascorbic Acid",
+    "aliases": [
+      "ethyl ascorbic acid"
+    ],
+    "category": "VITAMIN_C",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Stable vitamin C derivative that brightens."
+  },
+  {
+    "id": 62,
+    "name": "Tetrahexyldecyl Ascorbate",
+    "aliases": [
+      "thd ascorbate"
+    ],
+    "category": "VITAMIN_C",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Oil-soluble, stable vitamin C derivative."
+  },
+  {
+    "id": 63,
+    "name": "Magnesium Ascorbyl Phosphate",
+    "aliases": [
+      "map"
+    ],
+    "category": "VITAMIN_C",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Gentle, water-soluble vitamin C derivative."
+  },
+  {
+    "id": 64,
+    "name": "Ascorbyl Palmitate",
+    "aliases": [],
+    "category": "VITAMIN_C",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Oil-soluble vitamin C ester, mostly used as an antioxidant."
+  },
+  {
+    "id": 65,
+    "name": "Copper Tripeptide-1",
+    "aliases": [
+      "ghk-cu",
+      "copper peptide",
+      "copper peptides"
+    ],
+    "category": "COPPER_PEPTIDE",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Copper peptide that supports skin repair and collagen."
+  },
+  {
+    "id": 66,
+    "name": "Citronellol",
+    "aliases": [],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Fragrance component and known allergen."
+  },
+  {
+    "id": 67,
+    "name": "Geraniol",
+    "aliases": [],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Fragrance component and known allergen."
+  },
+  {
+    "id": 68,
+    "name": "Citral",
+    "aliases": [],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Lemon-scented fragrance allergen."
+  },
+  {
+    "id": 69,
+    "name": "Eugenol",
+    "aliases": [],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Clove-scented fragrance allergen."
+  },
+  {
+    "id": 70,
+    "name": "Coumarin",
+    "aliases": [],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Sweet-scented fragrance allergen."
+  },
+  {
+    "id": 71,
+    "name": "Hexyl Cinnamal",
+    "aliases": [],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Fragrance component and known allergen."
+  },
+  {
+    "id": 72,
+    "name": "Benzyl Salicylate",
+    "aliases": [],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Fragrance component; despite the name it does not exfoliate."
+  },
+  {
+    "id": 73,
+    "name": "Lavandula Angustifolia Oil",
+    "aliases": [
+      "lavender oil"
+    ],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Essential oil used for scent; can irritate sensitive skin."
+  },
+  {
+    "id": 74,
+    "name": "Citrus Limon Peel Oil",
+    "aliases": [
+      "lemon peel oil",
+      "lemon oil"
+    ],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Citrus essential oil; can cause irritation and sun sensitivity."
+  },
+  {
+    "id": 75,
+    "name": "Mentha Piperita Oil",
+    "aliases": [
+      "peppermint oil"
+    ],
+    "category": "FRAGRANCE",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE",
+      "DRY"
+    ],
+    "eveningOnly": false,
+    "description": "Cooling essential oil that often irritates."
+  },
+  {
+    "id": 76,
+    "name": "Isopropyl Alcohol",
+    "aliases": [
+      "isopropanol"
+    ],
+    "category": "ALCOHOL",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "DRY",
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Drying, astringent alcohol."
+  },
+  {
+    "id": 77,
+    "name": "Benzyl Alcohol",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Preservative used in small amounts; a fragrance allergen for some people."
+  },
+  {
+    "id": 78,
+    "name": "Rosa Canina Fruit Oil",
+    "aliases": [
+      "rosehip oil",
+      "rosa canina seed oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Light oil rich in fatty acids."
+  },
+  {
+    "id": 79,
+    "name": "Helianthus Annuus Seed Oil",
+    "aliases": [
+      "sunflower seed oil",
+      "sunflower oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Light oil high in linoleic acid; supports the skin barrier."
+  },
+  {
+    "id": 80,
+    "name": "Prunus Amygdalus Dulcis Oil",
+    "aliases": [
+      "sweet almond oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Softening emollient oil."
+  },
+  {
+    "id": 81,
+    "name": "Olea Europaea Fruit Oil",
+    "aliases": [
+      "olive oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Rich emollient oil."
+  },
+  {
+    "id": 82,
+    "name": "Theobroma Cacao Seed Butter",
+    "aliases": [
+      "cocoa butter"
+    ],
+    "category": "OIL",
+    "comedogenic": 4,
+    "irritant": false,
+    "avoidFor": [
+      "OILY"
+    ],
+    "eveningOnly": false,
+    "description": "Rich butter that can clog pores."
+  },
+  {
+    "id": 83,
+    "name": "Persea Gratissima Oil",
+    "aliases": [
+      "avocado oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 3,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Rich, nourishing oil."
+  },
+  {
+    "id": 84,
+    "name": "Vitis Vinifera Seed Oil",
+    "aliases": [
+      "grapeseed oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Light, fast-absorbing oil."
+  },
+  {
+    "id": 85,
+    "name": "Triticum Vulgare Germ Oil",
+    "aliases": [
+      "wheat germ oil"
+    ],
+    "category": "OIL",
+    "comedogenic": 5,
+    "irritant": false,
+    "avoidFor": [
+      "OILY"
+    ],
+    "eveningOnly": false,
+    "description": "Very rich oil with a high comedogenic rating."
+  },
+  {
+    "id": 86,
+    "name": "Caprylic/Capric Triglyceride",
+    "aliases": [
+      "caprylic capric triglyceride"
+    ],
+    "category": "OIL",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Light emollient made from coconut oil fatty acids."
+  },
+  {
+    "id": 87,
+    "name": "Isopropyl Palmitate",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 4,
+    "irritant": false,
+    "avoidFor": [
+      "OILY"
+    ],
+    "eveningOnly": false,
+    "description": "Emollient ester that can clog pores."
+  },
+  {
+    "id": 88,
+    "name": "Myristyl Myristate",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 5,
+    "irritant": false,
+    "avoidFor": [
+      "OILY"
+    ],
+    "eveningOnly": false,
+    "description": "Waxy emollient with a high comedogenic rating."
+  },
+  {
+    "id": 89,
+    "name": "Laureth-4",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 5,
+    "irritant": false,
+    "avoidFor": [
+      "OILY"
+    ],
+    "eveningOnly": false,
+    "description": "Emulsifier with a high comedogenic rating."
+  },
+  {
+    "id": 90,
+    "name": "Stearic Acid",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 2,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Fatty acid that thickens and softens."
+  },
+  {
+    "id": 91,
+    "name": "Glyceryl Stearate",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Emulsifier and emollient."
+  },
+  {
+    "id": 92,
+    "name": "Cyclopentasiloxane",
+    "aliases": [
+      "d5"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Volatile silicone that gives a silky feel."
+  },
+  {
+    "id": 93,
+    "name": "Hydrogenated Polyisobutene",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 1,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Synthetic emollient."
+  },
+  {
+    "id": 94,
+    "name": "Ceramide AP",
+    "aliases": [
+      "ceramide 6 ii"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Ceramide that supports the skin barrier."
+  },
+  {
+    "id": 95,
+    "name": "Ceramide EOP",
+    "aliases": [
+      "ceramide 1"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Ceramide that supports the skin barrier."
+  },
+  {
+    "id": 96,
+    "name": "Cholesterol",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Barrier lipid that works together with ceramides."
+  },
+  {
+    "id": 97,
+    "name": "Beta-Glucan",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Soothing, hydrating polysaccharide."
+  },
+  {
+    "id": 98,
+    "name": "Madecassoside",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Soothing compound from centella asiatica."
+  },
+  {
+    "id": 99,
+    "name": "Ectoin",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Protective molecule that soothes and hydrates."
+  },
+  {
+    "id": 100,
+    "name": "Bisabolol",
+    "aliases": [
+      "alpha-bisabolol"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Soothing ingredient from chamomile."
+  },
+  {
+    "id": 101,
+    "name": "Tranexamic Acid",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Fades dark spots; not an exfoliating acid."
+  },
+  {
+    "id": 102,
+    "name": "Alpha-Arbutin",
+    "aliases": [
+      "arbutin"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Brightening ingredient that fades dark spots."
+  },
+  {
+    "id": 103,
+    "name": "Glycyrrhiza Glabra Root Extract",
+    "aliases": [
+      "licorice root extract"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Brightening and soothing plant extract."
+  },
+  {
+    "id": 104,
+    "name": "Zinc PCA",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Helps control oil and supports acne-prone skin."
+  },
+  {
+    "id": 105,
+    "name": "Bakuchiol",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Plant-based retinol alternative; gentler and fine in the morning."
+  },
+  {
+    "id": 106,
+    "name": "Caffeine",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Antioxidant that can reduce the look of puffiness."
+  },
+  {
+    "id": 107,
+    "name": "Palmitoyl Pentapeptide-4",
+    "aliases": [
+      "matrixyl"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Signal peptide for firmer-looking skin."
+  },
+  {
+    "id": 108,
+    "name": "Acetyl Hexapeptide-8",
+    "aliases": [
+      "argireline",
+      "acetyl hexapeptide-3"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Peptide aimed at expression lines."
+  },
+  {
+    "id": 109,
+    "name": "Snail Secretion Filtrate",
+    "aliases": [
+      "snail mucin"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Hydrating, repairing filtrate."
+  },
+  {
+    "id": 110,
+    "name": "Sulfur",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "DRY"
+    ],
+    "eveningOnly": false,
+    "description": "Acne-fighting ingredient that can dry the skin."
+  },
+  {
+    "id": 111,
+    "name": "Kaolin",
+    "aliases": [
+      "kaolin clay",
+      "white clay"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Clay that absorbs excess oil."
+  },
+  {
+    "id": 112,
+    "name": "Tocopheryl Acetate",
+    "aliases": [
+      "vitamin e acetate"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Stable form of vitamin E; antioxidant."
+  },
+  {
+    "id": 113,
+    "name": "Sodium Laureth Sulfate",
+    "aliases": [
+      "sles"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Foaming cleanser, milder than SLS but can still dry the skin."
+  },
+  {
+    "id": 114,
+    "name": "Cocamidopropyl Betaine",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Mild foaming cleanser."
+  },
+  {
+    "id": 115,
+    "name": "Sodium Benzoate",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Preservative."
+  },
+  {
+    "id": 116,
+    "name": "Potassium Sorbate",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Preservative."
+  },
+  {
+    "id": 117,
+    "name": "Ethylhexylglycerin",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Preservative booster and skin conditioner."
+  },
+  {
+    "id": 118,
+    "name": "Methylparaben",
+    "aliases": [
+      "paraben"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Well-studied preservative used in low amounts."
+  },
+  {
+    "id": 119,
+    "name": "Propylparaben",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Preservative used in low amounts."
+  },
+  {
+    "id": 120,
+    "name": "Disodium EDTA",
+    "aliases": [
+      "edta"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Chelating agent that keeps the formula stable."
+  },
+  {
+    "id": 121,
+    "name": "Xanthan Gum",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Natural thickener."
+  },
+  {
+    "id": 122,
+    "name": "Carbomer",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Thickener that forms gels."
+  },
+  {
+    "id": 123,
+    "name": "Sodium Hydroxide",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Adjusts the pH of the formula in small amounts."
+  },
+  {
+    "id": 124,
+    "name": "Citric Acid",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Usually used in tiny amounts to adjust pH; not counted as an exfoliant."
+  },
+  {
+    "id": 125,
+    "name": "Polysorbate 20",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Emulsifier that helps oil and water mix."
+  },
+  {
+    "id": 126,
+    "name": "Butyl Methoxydibenzoylmethane",
+    "aliases": [
+      "avobenzone"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "UVA sunscreen filter."
+  },
+  {
+    "id": 127,
+    "name": "Octocrylene",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "UVB sunscreen filter; can cause allergies in some people."
+  },
+  {
+    "id": 128,
+    "name": "Ethylhexyl Methoxycinnamate",
+    "aliases": [
+      "octinoxate"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "UVB sunscreen filter."
+  },
+  {
+    "id": 129,
+    "name": "Homosalate",
+    "aliases": [],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "UVB sunscreen filter; a salicylate that does not exfoliate."
+  },
+  {
+    "id": 130,
+    "name": "Ethylhexyl Salicylate",
+    "aliases": [
+      "octisalate"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "UVB sunscreen filter; a salicylate that does not exfoliate."
+  },
+  {
+    "id": 131,
+    "name": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+    "aliases": [
+      "tinosorb s",
+      "bemotrizinol"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": false,
+    "avoidFor": [],
+    "eveningOnly": false,
+    "description": "Broad-spectrum, very stable sunscreen filter."
+  },
+  {
+    "id": 132,
+    "name": "Benzophenone-3",
+    "aliases": [
+      "oxybenzone"
+    ],
+    "category": "OTHER",
+    "comedogenic": 0,
+    "irritant": true,
+    "avoidFor": [
+      "SENSITIVE"
+    ],
+    "eveningOnly": false,
+    "description": "Sunscreen filter linked to allergies."
+  }
+]

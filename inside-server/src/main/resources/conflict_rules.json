@@ -1,0 +1,92 @@
+[
+  {
+    "categoryA": "RETINOID",
+    "categoryB": "AHA",
+    "severity": "AVOID",
+    "message": "A retinoid and AHAs on the same evening irritate the skin. Use them on different evenings."
+  },
+  {
+    "categoryA": "RETINOID",
+    "categoryB": "BHA",
+    "severity": "AVOID",
+    "message": "A retinoid and salicylic acid together dry out and irritate the skin. Alternate them."
+  },
+  {
+    "categoryA": "RETINOID",
+    "categoryB": "BENZOYL_PEROXIDE",
+    "severity": "AVOID",
+    "message": "Benzoyl peroxide can break down retinol and tretinoin and adds irritation. Use them at different times."
+  },
+  {
+    "categoryA": "RETINOID",
+    "categoryB": "VITAMIN_C",
+    "severity": "CAUTION",
+    "message": "Vitamin C and a retinoid are better tolerated apart: vitamin C in the morning, the retinoid in the evening."
+  },
+  {
+    "categoryA": "RETINOID",
+    "categoryB": "RETINOID",
+    "severity": "AVOID",
+    "message": "Two retinoid products in the same routine double the irritation. Keep only one."
+  },
+  {
+    "categoryA": "RETINOID",
+    "categoryB": "ADAPALENE",
+    "severity": "AVOID",
+    "message": "Adapalene is already a retinoid. Don't add a second retinoid product."
+  },
+  {
+    "categoryA": "ADAPALENE",
+    "categoryB": "AHA",
+    "severity": "AVOID",
+    "message": "Adapalene and AHAs on the same evening irritate the skin. Use them on different evenings."
+  },
+  {
+    "categoryA": "ADAPALENE",
+    "categoryB": "BHA",
+    "severity": "AVOID",
+    "message": "Adapalene and salicylic acid together dry out and irritate the skin. Alternate them."
+  },
+  {
+    "categoryA": "ADAPALENE",
+    "categoryB": "VITAMIN_C",
+    "severity": "CAUTION",
+    "message": "Use vitamin C in the morning and adapalene in the evening."
+  },
+  {
+    "categoryA": "VITAMIN_C",
+    "categoryB": "AHA",
+    "severity": "CAUTION",
+    "message": "Vitamin C and AHAs at the same time can irritate the skin. Keep vitamin C for the morning."
+  },
+  {
+    "categoryA": "VITAMIN_C",
+    "categoryB": "BENZOYL_PEROXIDE",
+    "severity": "AVOID",
+    "message": "Benzoyl peroxide oxidizes vitamin C and makes it ineffective."
+  },
+  {
+    "categoryA": "VITAMIN_C",
+    "categoryB": "COPPER_PEPTIDE",
+    "severity": "CAUTION",
+    "message": "Vitamin C reacts with the copper in copper peptides. Use them at different times of day."
+  },
+  {
+    "categoryA": "AHA",
+    "categoryB": "BHA",
+    "severity": "CAUTION",
+    "message": "Two acid exfoliants at the same time can over-exfoliate the skin."
+  },
+  {
+    "categoryA": "BENZOYL_PEROXIDE",
+    "categoryB": "AHA",
+    "severity": "CAUTION",
+    "message": "Benzoyl peroxide and AHAs together can dry out and irritate the skin."
+  },
+  {
+    "categoryA": "BENZOYL_PEROXIDE",
+    "categoryB": "BHA",
+    "severity": "CAUTION",
+    "message": "Benzoyl peroxide and salicylic acid together can dry out and irritate the skin."
+  }
+]
