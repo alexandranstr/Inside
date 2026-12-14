@@ -15,8 +15,8 @@ fun Application.configureStatusPages() {
         exception<NotFoundException> { call, cause ->
             call.respond(HttpStatusCode.NotFound, ErrorResponse(cause.message ?: "Not found"))
         }
-        exception<BadRequestException> { call, cause ->
-            call.respond(HttpStatusCode.BadRequest, ErrorResponse(cause.message ?: "Invalid request"))
+        exception<BadRequestException> { call, _ ->
+            call.respond(HttpStatusCode.BadRequest, ErrorResponse("Invalid request body"))
         }
         exception<SerializationException> { call, _ ->
             call.respond(HttpStatusCode.BadRequest, ErrorResponse("Invalid JSON"))

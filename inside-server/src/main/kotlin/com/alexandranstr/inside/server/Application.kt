@@ -6,6 +6,8 @@ import com.alexandranstr.inside.server.plugins.configureSerialization
 import com.alexandranstr.inside.server.plugins.configureStatusPages
 import com.alexandranstr.inside.server.repository.ConflictRuleRepository
 import com.alexandranstr.inside.server.repository.IngredientRepository
+import com.alexandranstr.inside.server.service.AnalysisService
+import com.alexandranstr.inside.server.service.IngredientService
 import io.ktor.server.application.Application
 import io.ktor.server.application.install
 import io.ktor.server.application.log
@@ -22,9 +24,11 @@ fun Application.module() {
     DatabaseFactory.init(log)
     val ingredientRepository = IngredientRepository()
     val conflictRuleRepository = ConflictRuleRepository()
+    val ingredientService = IngredientService(ingredientRepository)
+    val analysisService = AnalysisService(ingredientRepository, conflictRuleRepository)
 
     install(CallLogging)
     configureSerialization()
     configureStatusPages()
-    configureRouting()
+    configureRouting(ingredientService, analysisService)
 }
