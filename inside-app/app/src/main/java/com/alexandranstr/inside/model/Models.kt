@@ -23,6 +23,11 @@ data class IngredientResult(
     val reason: String,
 )
 
+data class Analysis(
+    val results: List<IngredientResult>,
+    val overall: Verdict,
+)
+
 data class Product(
     val id: Long = 0,
     val name: String,
