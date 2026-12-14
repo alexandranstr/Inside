@@ -1,0 +1,107 @@
+@host = http://localhost:8080
+
+### Health check
+GET {{host}}/health
+
+### Get all ingredients
+GET {{host}}/ingredients
+
+### Search ingredients
+GET {{host}}/ingredients?search=acid
+
+### Get one ingredient
+GET {{host}}/ingredients/10
+
+### Get a missing ingredient (404)
+GET {{host}}/ingredients/9999
+
+### Get with an invalid id (400)
+GET {{host}}/ingredients/abc
+
+### Add an ingredient
+POST {{host}}/ingredients
+Content-Type: application/json
+
+{
+  "name": "Polyglutamic Acid",
+  "aliases": ["pga"],
+  "category": "HUMECTANT",
+  "comedogenic": 0,
+  "irritant": false,
+  "avoidFor": [],
+  "eveningOnly": false,
+  "description": "Humectant that holds more water than hyaluronic acid."
+}
+
+### Add an invalid ingredient (400)
+POST {{host}}/ingredients
+Content-Type: application/json
+
+{
+  "name": "",
+  "category": "OTHER",
+  "comedogenic": 9,
+  "irritant": false,
+  "description": "Invalid"
+}
+
+### Add a duplicate ingredient (400)
+POST {{host}}/ingredients
+Content-Type: application/json
+
+{
+  "name": "Glycerin",
+  "category": "HUMECTANT",
+  "comedogenic": 0,
+  "irritant": false,
+  "description": "Duplicate"
+}
+
+### Update an ingredient
+PUT {{host}}/ingredients/133
+Content-Type: application/json
+
+{
+  "name": "Polyglutamic Acid",
+  "aliases": ["pga", "sodium polyglutamate"],
+  "category": "HUMECTANT",
+  "comedogenic": 0,
+  "irritant": false,
+  "avoidFor": [],
+  "eveningOnly": false,
+  "description": "Film-forming humectant that keeps the skin hydrated."
+}
+
+### Delete an ingredient
+DELETE {{host}}/ingredients/133
+
+### Analyze a product
+POST {{host}}/analyze
+Content-Type: application/json
+
+{
+  "skinType": "SENSITIVE",
+  "ingredients": ["Aqua", "Glycerin", "Niacinamide", "Parfum", "Retinol", "Unknown Extract"]
+}
+
+### Analyze an empty list (400)
+POST {{host}}/analyze
+Content-Type: application/json
+
+{
+  "skinType": "OILY",
+  "ingredients": []
+}
+
+### Check a routine
+POST {{host}}/routine/check
+Content-Type: application/json
+
+{
+  "products": [
+    { "name": "Vitamin C Serum", "timeOfDay": "MORNING", "ingredients": ["Aqua", "Ascorbic Acid", "Glycerin"] },
+    { "name": "Retinol Cream", "timeOfDay": "MORNING", "ingredients": ["Aqua", "Retinol", "Squalane"] },
+    { "name": "Glycolic Toner", "timeOfDay": "EVENING", "ingredients": ["Aqua", "Glycolic Acid"] },
+    { "name": "Retinol Serum", "timeOfDay": "EVENING", "ingredients": ["Aqua", "Retinol"] }
+  ]
+}
