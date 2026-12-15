@@ -1,7 +1,6 @@
 package com.alexandranstr.inside
 
 import android.app.Application
-import com.alexandranstr.inside.di.AppContainer
 
 class InsideApp : Application() {
 

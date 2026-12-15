@@ -3,8 +3,8 @@ package com.alexandranstr.inside.data.local
 import androidx.room.Entity
 import androidx.room.Index
 import androidx.room.PrimaryKey
-import com.alexandranstr.inside.model.TimeOfDay
-import com.alexandranstr.inside.model.Verdict
+import com.alexandranstr.inside.models.TimeOfDay
+import com.alexandranstr.inside.models.Verdict
 
 @Entity(tableName = "products", indices = [Index("userId")])
 data class ProductEntity(

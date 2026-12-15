@@ -1,9 +1,9 @@
-package com.alexandranstr.inside.data
+package com.alexandranstr.inside.repository
 
 import com.alexandranstr.inside.data.local.ProductDao
 import com.alexandranstr.inside.data.local.ProductEntity
-import com.alexandranstr.inside.model.IngredientResult
-import com.alexandranstr.inside.model.Product
+import com.alexandranstr.inside.models.IngredientResult
+import com.alexandranstr.inside.models.Product
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map

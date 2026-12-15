@@ -1,39 +1,37 @@
-package com.alexandranstr.inside.ui.auth
+package com.alexandranstr.inside.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.alexandranstr.inside.R
+import com.alexandranstr.inside.models.TimeOfDay
+import com.alexandranstr.inside.ui.components.InsideTopBar
 
 @Composable
-fun LoginScreen(
-    onLoggedIn: () -> Unit,
-    onRegisterClick: () -> Unit,
+fun AddProductScreen(
+    timeOfDay: TimeOfDay,
+    onSaved: () -> Unit,
+    onBack: () -> Unit,
 ) {
-    Scaffold { padding ->
+    val title = stringResource(
+        if (timeOfDay == TimeOfDay.MORNING) R.string.add_morning_product else R.string.add_evening_product,
+    )
+    Scaffold(topBar = { InsideTopBar(title, onBack = onBack) }) { padding ->
         Column(
             modifier = Modifier.fillMaxSize().padding(padding).padding(24.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
+            verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Text(
-                text = stringResource(R.string.app_name),
-                style = MaterialTheme.typography.displayMedium,
-                color = MaterialTheme.colorScheme.primary,
-            )
-            Button(onClick = onLoggedIn) { Text(stringResource(R.string.log_in)) }
-            TextButton(onClick = onRegisterClick) { Text(stringResource(R.string.create_account)) }
+            Button(onClick = onSaved) { Text(stringResource(R.string.save_to_routine)) }
         }
     }
 }

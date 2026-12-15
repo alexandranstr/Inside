@@ -1,22 +1,21 @@
-package com.alexandranstr.inside.di
+package com.alexandranstr.inside
 
 import android.content.Context
 import androidx.room.Room
-import com.alexandranstr.inside.BuildConfig
-import com.alexandranstr.inside.data.AnalysisRepository
-import com.alexandranstr.inside.data.AuthRepository
-import com.alexandranstr.inside.data.ProductRepository
-import com.alexandranstr.inside.data.ProfileRepository
 import com.alexandranstr.inside.data.local.InsideDatabase
 import com.alexandranstr.inside.data.remote.InsideApi
+import com.alexandranstr.inside.repository.AnalysisRepository
+import com.alexandranstr.inside.repository.AuthRepository
+import com.alexandranstr.inside.repository.ProductRepository
+import com.alexandranstr.inside.repository.ProfileRepository
 import com.google.firebase.auth.FirebaseAuth
+import java.util.concurrent.TimeUnit
 import kotlinx.serialization.json.Json
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit
 import retrofit2.converter.kotlinx.serialization.asConverterFactory
-import java.util.concurrent.TimeUnit
 
 class AppContainer(context: Context) {
 

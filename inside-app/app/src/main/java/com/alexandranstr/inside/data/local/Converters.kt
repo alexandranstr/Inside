@@ -1,9 +1,9 @@
 package com.alexandranstr.inside.data.local
 
 import androidx.room.TypeConverter
-import com.alexandranstr.inside.model.SkinType
-import com.alexandranstr.inside.model.TimeOfDay
-import com.alexandranstr.inside.model.Verdict
+import com.alexandranstr.inside.models.SkinType
+import com.alexandranstr.inside.models.TimeOfDay
+import com.alexandranstr.inside.models.Verdict
 import kotlinx.serialization.json.Json
 
 class Converters {

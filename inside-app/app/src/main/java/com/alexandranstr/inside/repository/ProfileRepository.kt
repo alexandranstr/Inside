@@ -1,8 +1,8 @@
-package com.alexandranstr.inside.data
+package com.alexandranstr.inside.repository
 
 import com.alexandranstr.inside.data.local.UserProfileDao
 import com.alexandranstr.inside.data.local.UserProfileEntity
-import com.alexandranstr.inside.model.SkinType
+import com.alexandranstr.inside.models.SkinType
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map

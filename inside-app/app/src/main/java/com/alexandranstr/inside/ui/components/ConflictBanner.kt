@@ -19,8 +19,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.alexandranstr.inside.R
-import com.alexandranstr.inside.model.Conflict
-import com.alexandranstr.inside.model.Severity
+import com.alexandranstr.inside.models.Conflict
+import com.alexandranstr.inside.models.Severity
 import com.alexandranstr.inside.ui.theme.verdictColors
 
 @Composable

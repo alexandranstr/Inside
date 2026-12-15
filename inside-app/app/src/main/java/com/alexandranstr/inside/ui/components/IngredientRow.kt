@@ -20,8 +20,8 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.alexandranstr.inside.R
-import com.alexandranstr.inside.model.IngredientResult
-import com.alexandranstr.inside.model.Verdict
+import com.alexandranstr.inside.models.IngredientResult
+import com.alexandranstr.inside.models.Verdict
 import com.alexandranstr.inside.ui.theme.verdictColors
 
 @Composable
@@ -44,7 +44,7 @@ fun IngredientRow(
         )
         Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Text(
-                text = result.matchedName ?: result.input,
+                text = result.matched?.name ?: result.input,
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSurface,
             )
