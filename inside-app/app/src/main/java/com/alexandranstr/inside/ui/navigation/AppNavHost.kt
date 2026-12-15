@@ -6,11 +6,12 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
-import com.alexandranstr.inside.ui.addproduct.AddProductScreen
-import com.alexandranstr.inside.ui.auth.LoginScreen
-import com.alexandranstr.inside.ui.auth.RegisterScreen
-import com.alexandranstr.inside.ui.detail.ProductDetailScreen
-import com.alexandranstr.inside.ui.routine.RoutineScreen
+import com.alexandranstr.inside.ui.screens.AddProductScreen
+import com.alexandranstr.inside.ui.screens.LoginScreen
+import com.alexandranstr.inside.ui.screens.ProductDetailScreen
+import com.alexandranstr.inside.ui.screens.RegisterScreen
+import com.alexandranstr.inside.ui.screens.RoutineScreen
+import com.alexandranstr.inside.ui.screens.WelcomeScreen
 
 @Composable
 fun AppNavHost(
@@ -19,18 +20,35 @@ fun AppNavHost(
 ) {
     NavHost(
         navController = navController,
-        startDestination = if (isLoggedIn) Routine else Login,
+        startDestination = if (isLoggedIn) Routine else Welcome,
     ) {
-        composable<Login> {
-            LoginScreen(
-                onLoggedIn = { navController.openRoutineAfterAuth() },
+        composable<Welcome> {
+            WelcomeScreen(
+                onLoginClick = { navController.navigate(Login()) { launchSingleTop = true } },
                 onRegisterClick = { navController.navigate(Register) { launchSingleTop = true } },
+            )
+        }
+        composable<Login> { backStackEntry ->
+            LoginScreen(
+                initialEmail = backStackEntry.toRoute<Login>().email,
+                onLoggedIn = { navController.openRoutineAfterAuth() },
+                onRegisterClick = {
+                    navController.navigate(Register) {
+                        popUpTo<Login> { inclusive = true }
+                        launchSingleTop = true
+                    }
+                },
             )
         }
         composable<Register> {
             RegisterScreen(
                 onRegistered = { navController.openRoutineAfterAuth() },
-                onBack = { navController.popBackStack() },
+                onLoginClick = { email ->
+                    navController.navigate(Login(email)) {
+                        popUpTo<Register> { inclusive = true }
+                        launchSingleTop = true
+                    }
+                },
             )
         }
         composable<Routine> {
@@ -42,7 +60,7 @@ fun AppNavHost(
                     navController.navigate(ProductDetail(productId)) { launchSingleTop = true }
                 },
                 onLoggedOut = {
-                    navController.navigate(Login) {
+                    navController.navigate(Welcome) {
                         popUpTo<Routine> { inclusive = true }
                         launchSingleTop = true
                     }
@@ -70,7 +88,7 @@ fun AppNavHost(
 
 private fun NavHostController.openRoutineAfterAuth() {
     navigate(Routine) {
-        popUpTo<Login> { inclusive = true }
+        popUpTo<Welcome> { inclusive = true }
         launchSingleTop = true
     }
 }

@@ -1,10 +1,13 @@
 package com.alexandranstr.inside.ui.navigation
 
-import com.alexandranstr.inside.model.TimeOfDay
+import com.alexandranstr.inside.models.TimeOfDay
 import kotlinx.serialization.Serializable
 
 @Serializable
-object Login
+object Welcome
+
+@Serializable
+data class Login(val email: String = "")
 
 @Serializable
 object Register
