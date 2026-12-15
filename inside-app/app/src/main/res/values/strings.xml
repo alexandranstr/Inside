@@ -1,3 +1,20 @@
 <resources>
     <string name="app_name">Inside</string>
+    <string name="back">Back</string>
+    <string name="log_in">Log in</string>
+    <string name="log_out">Log out</string>
+    <string name="create_account">Create account</string>
+    <string name="my_routine">My routine</string>
+    <string name="add_morning_product">Add morning product</string>
+    <string name="add_evening_product">Add evening product</string>
+    <string name="open_sample_product">Open product 1</string>
+    <string name="save_to_routine">Save to routine</string>
+    <string name="product_details">Product details</string>
+    <string name="product_number">Product #%1$d</string>
+    <string name="delete">Delete</string>
+    <string name="verdict_good">Good</string>
+    <string name="verdict_caution">Caution</string>
+    <string name="verdict_avoid">Avoid</string>
+    <string name="verdict_unknown">Unknown</string>
+    <string name="conflict_pair">%1$s + %2$s</string>
 </resources>
